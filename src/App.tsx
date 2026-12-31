@@ -1,12 +1,11 @@
-import { useState } from 'react'
+import { business } from "./config/business"
 
 function App() {
-  const [count, setCount] = useState(0)
 
   return (
     <header>
       <h1>
-        Sitio de reservas
+        {business.name}
       </h1>
     </header>
   )
